@@ -1,0 +1,14 @@
+Backtest Metrics
+================
+Total return:                 94.48%
+Annualized return:            12.96%
+Annualized volatility:        15.58%
+Sharpe ratio:                 0.8601
+Maximum drawdown:             -29.96%
+Win rate:                     50.87%
+Number of trades:             165
+
+Buy-and-hold return:          114.43%
+Strategy return before costs: 129.37%
+Strategy return after costs:  94.48%
+Transaction cost per trade:   0.10%

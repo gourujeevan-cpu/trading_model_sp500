@@ -1,0 +1,24 @@
+Random Forest Classification Metrics
+===========================================
+Training period: 2010-10-18 to 2020-12-31
+Test period: 2021-01-04 to 2026-06-25
+
+Accuracy:  0.5935
+Precision: 0.6264
+Recall:    0.8111
+F1-score:  0.7069
+
+Confusion Matrix
+Rows: actual class, columns: predicted class
+[[142 402]
+ [157 674]]
+
+Classification Report
+              precision    recall  f1-score   support
+
+           0       0.47      0.26      0.34       544
+           1       0.63      0.81      0.71       831
+
+    accuracy                           0.59      1375
+   macro avg       0.55      0.54      0.52      1375
+weighted avg       0.57      0.59      0.56      1375
